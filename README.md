@@ -58,6 +58,16 @@ An interactive application for estimating carbon emissions and exploring persona
 | HealthNutriSnapAI | Computer vision for nutrition analysis |
 | Insurance Fraud Detection | Machine learning for suspicious claim patterns |
 
+## AI Architecture Explorer
+
+Explore seven AI concepts through original animated architecture diagrams and practical examples: **AI, ML, Deep Learning, Generative AI, RAG, AI Agents and Agentic AI.**
+
+[![Open the interactive AI Architecture Explorer](./ai-architecture.svg)](https://chinmayeegithubid.github.io/chinmayeegithubid/)
+
+[![Launch AI Architecture Explorer](https://img.shields.io/badge/Explore-Interactive_Architecture-197A80?style=for-the-badge)](https://chinmayeegithubid.github.io/chinmayeegithubid/)
+
+Choose a concept, run its architecture, watch each node activate, and follow the illustrative execution trace. No installation or API key required; all examples are simulated for learning. AI fields and system patterns are related but do not form a compulsory stack.
+
 ## Technical expertise
 
 | Area | Technologies & capabilities |
