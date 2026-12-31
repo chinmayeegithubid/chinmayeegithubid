@@ -62,9 +62,9 @@ An interactive application for estimating carbon emissions and exploring persona
 
 A continuously animated, interconnected systems map of **AI, ML, Deep Learning, Generative AI, RAG, AI Agents and Agentic AI.**
 
-[![Open the interactive AI Architecture Explorer](https://raw.githubusercontent.com/chinmayeegithubid/chinmayeegithubid/0291fe23018f246f1b19ac915919cb511612c80f/ai-architecture.svg)](https://chinmayeegithubid.github.io/chinmayeegithubid/)
+[![Open the interactive AI Architecture Explorer](https://raw.githubusercontent.com/chinmayeegithubid/chinmayeegithubid/0291fe23018f246f1b19ac915919cb511612c80f/ai-architecture.svg)](https://chinmayeegithubid.github.io/chinmayeegithubid/index.html)
 
-[![Launch AI Architecture Explorer](https://img.shields.io/badge/Explore-Interactive_Architecture-197A80?style=for-the-badge)](https://chinmayeegithubid.github.io/chinmayeegithubid/)
+[![Launch AI Architecture Explorer](https://img.shields.io/badge/Explore-Interactive_Architecture-197A80?style=for-the-badge)](https://chinmayeegithubid.github.io/chinmayeegithubid/index.html)
 
 Follow the moving signals directly on the map: nested learning fields, neural networks, retrieval, tool calls, feedback loops, and agent orchestration. Open the explorer for automatically looping examples and detailed execution traces. No installation or API key required; all examples are simulated for learning. AI fields and system patterns are related but do not form a compulsory stack.
 
