@@ -77,7 +77,7 @@ An interactive application for estimating carbon emissions and exploring persona
 
 **RasaLoom** is my independent creative portfolio, where I bring together original artwork, writing, storytelling, voice and music.
 
-[![RasaLoom](https://img.shields.io/badge/RasaLoom-Creative_Portfolio-7B3654?style=flat-square)](https://rasaloom.in/) &nbsp; [![Instagram](https://img.shields.io/badge/Instagram-Connect-C13584?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nayakchinmayee1/)
+[![RasaLoom](https://img.shields.io/badge/RasaLoom-Creative_Portfolio-7B3654?style=flat-square)](https://rasaloom.in/) &nbsp; [![Instagram](https://img.shields.io/badge/Instagram-Connect-C13584?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/chinmayee_nayak1111/)
 
 ---
 
