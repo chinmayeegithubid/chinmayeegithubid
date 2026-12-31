@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Chinmayee Nayak | Data &amp; AI Engineer</title><desc id="desc">A navy and teal engineering portfolio banner with a database, connected model nodes and an insight chart.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B142B"/><stop offset=".62" stop-color="#132747"/><stop offset="1" stop-color="#153C4A"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#44DDCE" stop-opacity=".27"/><stop offset="1" stop-color="#44DDCE" stop-opacity="0"/></radialGradient>
+<linearGradient id="accent"><stop stop-color="#52E7CA"/><stop offset="1" stop-color="#75B9FF"/></linearGradient>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M 34 0 H 0 V 34" fill="none" stroke="#9EB7D5" stroke-opacity=".075" stroke-width="1"/></pattern>
+<clipPath id="clip"><rect width="1200" height="350" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="350" fill="url(#bg)"/>
+<rect x="730" width="470" height="350" fill="url(#grid)"/>
+<circle cx="1020" cy="166" r="256" fill="url(#glow)"/>
+<path d="M700 350L1010 0H1200V350Z" fill="#5C8DB6" opacity=".055"/>
+<path d="M770 0L1190 0 M810 350L1200 350" stroke="#5DE1CE" stroke-width="2" opacity=".16"/>
+<rect x="0" y="0" width="9" height="350" fill="url(#accent)"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="62" y="60" font-size="15" font-weight="700" letter-spacing="4" fill="#78E5D1">ENGINEERING PORTFOLIO</text>
+<text x="58" y="135" font-size="62" font-weight="700" letter-spacing="-1.8" fill="#F5F9FF">Chinmayee Nayak</text>
+<text x="62" y="182" font-size="31" font-weight="600" fill="#92F0DC">Data &amp; AI Engineer</text>
+<rect x="62" y="199" width="107" height="4" rx="2" fill="url(#accent)"/>
+<text x="62" y="241" font-size="21" font-weight="500" fill="#CFDEEF">Database Engineering  •  Applied AI  •  Generative AI</text>
+<text x="62" y="280" font-size="18" fill="#A6BBD1">From reliable data foundations to intelligent applications</text>
+<text x="62" y="322" font-size="15" font-weight="600" letter-spacing="1" fill="#78E5D1">SQL   /   PYTHON   /   CLOUD   /   ML   /   LLM</text>
+</g>
+<!-- Data foundation, inference network and insight cards -->
+<g stroke="#88B8D4" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".7">
+<path d="M836 174H873L918 102 M873 174L918 174 M873 174L918 246"/><path d="M918 102L984 141 M918 102L984 209 M918 174L984 141 M918 174L984 209 M918 246L984 141 M918 246L984 209"/><path d="M984 141L1028 174 M984 209L1028 174H1055"/>
+<path d="M800 83V47H1057V86 M803 267V305H1098V260" stroke-dasharray="5 9" opacity=".45"/>
+</g>
+<g>
+<rect x="764" y="124" width="73" height="100" rx="14" fill="#102943" stroke="#70DFCE" stroke-opacity=".8"/>
+<ellipse cx="800.5" cy="150" rx="24" ry="10" fill="#163B53" stroke="#80E7D6" stroke-width="2"/>
+<path d="M776.5 150V190C776.5 203 824.5 203 824.5 190V150M776.5 170C776.5 183 824.5 183 824.5 170" fill="none" stroke="#80E7D6" stroke-width="2"/>
+<circle cx="873" cy="174" r="6" fill="#79E5D2"/>
+<g fill="#142E4A" stroke="#84BFFF" stroke-width="2"><circle cx="918" cy="102" r="14"/><circle cx="918" cy="174" r="14"/><circle cx="918" cy="246" r="14"/><circle cx="984" cy="141" r="15"/><circle cx="984" cy="209" r="15"/></g>
+<g fill="#80EBD8"><circle cx="918" cy="102" r="5"/><circle cx="918" cy="174" r="5"/><circle cx="918" cy="246" r="5"/><circle cx="984" cy="141" r="5"/><circle cx="984" cy="209" r="5"/><circle cx="1028" cy="174" r="7"/></g>
+<rect x="1055" y="125" width="104" height="99" rx="14" fill="#102943" stroke="#7CC6EA" stroke-opacity=".9"/>
+<g fill="#6FDACE"><rect x="1075" y="188" width="12" height="16" rx="3"/><rect x="1093" y="175" width="12" height="29" rx="3"/><rect x="1111" y="166" width="12" height="38" rx="3"/><rect x="1129" y="151" width="12" height="53" rx="3"/></g>
+<path d="M1074 173L1099 160L1117 151L1139 142" fill="none" stroke="#8ECDFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#B1E2E3"><text x="800" y="244">DATA</text><text x="952" y="285">MODEL</text><text x="1107" y="244">INSIGHT</text></g>
+<g fill="#8EF1DB"><circle cx="1057" cy="47" r="3"/><circle cx="803" cy="267" r="3"/><circle cx="1098" cy="305" r="3"/></g>
+</g><rect x="1" y="1" width="1198" height="348" rx="23" fill="none" stroke="#5482A6" stroke-opacity=".45" stroke-width="2"/>
+</svg>
