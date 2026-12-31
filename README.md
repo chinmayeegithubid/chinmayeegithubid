@@ -73,6 +73,12 @@ An interactive application for estimating carbon emissions and exploring persona
 - Building practical AI applications with grounded responses, validated data, clear evidence and responsible automation.
 - Writing maintainable software, automated tests and documentation that make systems easier to operate and understand.
 
+## Beyond engineering
+
+**RasaLoom** is my independent creative portfolio, where I bring together original artwork, writing, storytelling, voice and music.
+
+[![RasaLoom](https://img.shields.io/badge/RasaLoom-Creative_Portfolio-7B3654?style=flat-square)](https://rasaloom.in/) &nbsp; [![Instagram](https://img.shields.io/badge/Instagram-Connect-C13584?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nayakchinmayee1/)
+
 ---
 
 <div align="center">
