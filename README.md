@@ -1,96 +1,88 @@
-![Banner](./Banner.png)
+<div align="center">
 
-👋 Hi, I’m Chinmayee Nayak  
+# Chinmayee Nayak
 
-🚀 Data & AI Engineer | SQL • PL/SQL • ETL • Python • ML & AI  • Generative AI 
-💼 Delivery Module Lead @ Mphasis  
-🌱 Turning complex data into intelligent, real-world solutions
+### Data & AI Engineer | Database Engineering · Applied AI · Generative AI
 
----
+**Delivery Module Lead @ Mphasis** · Bengaluru, India  
+9+ years of software, database and data engineering experience
 
-## 👩‍💻 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chinmayee-n-134388187/) &nbsp; [![Live AI Demo](https://img.shields.io/badge/Live_AI_Demo-Open-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://payment-exception-intelligence.streamlit.app/) &nbsp; [![GitHub](https://img.shields.io/badge/GitHub-Projects-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/chinmayeegithubid?tab=repositories)
 
-I am a **data-focused engineer** with strong expertise in **SQL, PL/SQL, MS SQL, ETL, and Python**, complemented by hands-on experience in **AI, Machine Learning, and Generative AI (LLMs)**.
+**Microsoft Certified: SQL AI Developer Associate (DP-800) · December 2026**
 
-I enjoy working at the intersection of **data engineering and AI**, building solutions that are:
-- Reliable and scalable  
-- Business-driven  
-- Production-ready  
-
-My strength lies in **bridging traditional database & ETL systems with modern AI-powered applications**.
+</div>
 
 ---
 
-## 🧠 Core Skills & Expertise
+## About me
 
-### 🗄️ Databases & SQL
-- SQL, PL/SQL, MS SQL  
-- Complex queries, stored procedures, performance tuning  
-- Business-rule-based data transformations  
+I build data-intensive systems and AI-powered applications that connect reliable data with intelligent decision-making. My professional background spans banking, database development, data integration, reconciliation, analytics and cloud modernization. I apply that foundation to hands-on Python, machine learning and generative AI projects.
 
-### 🔄 ETL & Data Engineering
-- End-to-end ETL pipelines  
-- Data validation, reconciliation, and error handling  
-- Reporting and analytics workflows  
+| Data & Database Engineering | Applied AI & Generative AI |
+| --- | --- |
+| SQL/PLSQL, PostgreSQL, relational and distributed databases | Python, machine learning, LLM application development |
+| Data modelling, ETL/ELT, validation and reconciliation | Retrieval-augmented generation (RAG), tool calling, document intelligence |
+| Database modernization, performance tuning and AWS | FastAPI, Streamlit, evaluation and human-in-the-loop workflows |
 
-### 🐍 Python
-- Automation and data processing  
-- ETL logic implementation  
-- Backend and AI application development  
+## Featured projects
 
-### 🤖 AI / ML / Generative AI
-- Machine Learning models for prediction and detection  
-- Generative AI & LLMs for document intelligence and assistants  
-- Gemini-powered AI applications  
+### 01 · Payment Exception Intelligence
 
----
+**Banking reconciliation + machine learning + LLM-assisted investigation**
 
-## 🚀 Featured Projects (Selected Work)
+An interactive reference implementation using fictional payment and ledger events. It detects duplicate payment IDs, status/amount mismatches, missing events and stuck transactions, with Isolation Forest for unusual patterns and evidence-based runbook retrieval. The protected LLM workflow uses bounded, read-only tool calling; investigation recommendations require human review.
 
-🌍 **AI Carbon Footprint Calculator**  
-🔗 https://carbon-app.streamlit.app  
-<sub><i>End-to-end AI application that estimates CO₂ emissions and provides personalized, Gemini-powered climate recommendations.</i></sub>
+**Stack:** Python · SQL/SQLite · Scikit-learn · TF-IDF retrieval · GPT-OSS/Groq · Streamlit
 
-🧾 **Bank Statement Extractor**  
-🔗 https://github.com/chinmayeegithubid/BankStatement-Extractor  
-<sub><i>AI-OCR + LLM-based solution to extract, structure, and analyze financial data from bank statements.</i></sub>
+[![Open Live Demo](https://img.shields.io/badge/Open-Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://payment-exception-intelligence.streamlit.app/) [![Source Code](https://img.shields.io/badge/View-Source_Code-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chinmayeegithubid/payment-exception-intelligence-demo)
 
-🥗 **HealthNutriSnapAI**  
-<sub><i>Vision-based nutrition analysis system that estimates calories and nutrients from food images.</i></sub>
+_Public demo runs the evidence workflow without requiring an API key; it also includes a labelled example of verified live LLM inference. Synthetic data only._
 
-🔍 **Insurance Fraud Detection System**  
-<sub><i>Machine-learning driven solution to identify suspicious insurance transactions and risk patterns.</i></sub>
+### 02 · Bank Statement Extractor
 
----
+A multimodal document intelligence application using Google Gemini to answer natural-language questions about uploaded bank statement images. Built using Python and Streamlit.
 
-## 🛠️ Technical Stack
+[View source and documentation](https://github.com/chinmayeegithubid/BankStatement-Extractor)
 
-| Area | Technologies |
-|-----|-------------|
-| **Databases** | SQL, PL/SQL, MS SQL |NoSQL
-| **ETL & Data** | ETL Pipelines, Data Validation, Transformations, Reporting |
-| **Programming** | Python |
-| **AI & ML** | Machine Learning, Generative AI, LLMs, Gemini AI |Open AI
-| **Visualization & Apps** | Streamlit, Pandas, Matplotlib, Seaborn |
-| **Backend & APIs** | REST APIs, FastAPI, Flask |
-| **Deployment** | Streamlit Cloud, GitHub Pages |
+### 03 · AI Carbon Footprint Calculator
 
----
+An interactive application for estimating carbon emissions and exploring personalized climate recommendations powered by Gemini.
 
-## 🎯 What I Focus On
+[Open live application](https://carbon-app.streamlit.app)
 
-- Building scalable and reliable **data pipelines**  
-- Creating **AI-powered applications** that deliver real value  
-- Automating complex workflows using Python  
-- Writing clean, maintainable, and production-ready code  
+### More machine learning & AI projects
 
----
+| Project | Focus |
+| --- | --- |
+| [Human Activity Recognition](https://github.com/chinmayeegithubid/Human_Activity_Recognition_with_smartphone_Project) | Sensor data exploration and activity classification |
+| [Plant Disease Prediction](https://github.com/chinmayeegithubid/Plant-Disease-Prediction-with-CNN-Image-Classifier_Deeplearning-Project) | CNN-based image classification |
+| [YouTube Summarization](https://github.com/chinmayeegithubid/Youtube-Summarization-by-using-Hugging-Face-ASR) | Speech-to-text and content summarization |
+| HealthNutriSnapAI | Computer vision for nutrition analysis |
+| Insurance Fraud Detection | Machine learning for suspicious claim patterns |
 
-## 🤝 Let’s Connect
+## Technical expertise
 
-🔗 **LinkedIn:** https://www.linkedin.com/in/chinmayee-n-134388187/  
-💬 Open to collaboration, discussions, and impactful project ideas  
+| Area | Technologies & capabilities |
+| --- | --- |
+| **AI & ML** | Python, LLMs, Generative AI, Agentic AI, RAG, tool calling, Gemini, GPT-OSS, Scikit-learn, Pandas, NumPy |
+| **Databases** | Oracle SQL/PLSQL, PostgreSQL, Aurora PostgreSQL, SQL Server/T-SQL, CockroachDB, Snowflake |
+| **Data Engineering** | ETL/ELT, data warehousing, data modelling, reconciliation, data quality, AWS Glue, Informatica, SSIS, CloverDX, Varicent |
+| **Cloud & DevOps** | AWS S3, RDS/Aurora, Glue Data Catalog, Athena, ECS Fargate, IAM, VPC, Terraform, Liquibase, Jenkins, Jules, Spinnaker, Git/GitHub, Bitbucket |
+| **Applications & Analytics** | FastAPI, Flask, REST APIs, Streamlit, Tableau, Power BI, SAP BusinessObjects |
+
+## Professional focus
+
+- Modernizing database platforms and designing reliable data workflows.
+- Building practical AI applications with grounded responses, validated data, clear evidence and responsible automation.
+- Writing maintainable software, automated tests and documentation that make systems easier to operate and understand.
 
 ---
 
-✨ *“Building intelligent systems where data meets purpose.”* ✨
+<div align="center">
+
+**Let's connect** · [LinkedIn](https://www.linkedin.com/in/chinmayee-n-134388187/) · [Explore my repositories](https://github.com/chinmayeegithubid?tab=repositories)
+
+_Building intelligent systems where data meets purpose._
+
+</div>
