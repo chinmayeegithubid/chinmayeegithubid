@@ -19,7 +19,7 @@
 <text x="58" y="135" font-size="62" font-weight="700" letter-spacing="-1.8" fill="#F5F9FF">Chinmayee Nayak</text>
 <text x="62" y="182" font-size="31" font-weight="600" fill="#92F0DC">Data &amp; AI Engineer</text>
 <rect x="62" y="199" width="107" height="4" rx="2" fill="url(#accent)"/>
-<text x="62" y="241" font-size="21" font-weight="500" fill="#CFDEEF">Database Engineering  •  Applied AI  •  Generative AI</text>
+<text x="62" y="241" font-size="19" font-weight="500" fill="#CFDEEF">Data Engineering  •  Database Engineering  •  AI/ML  •  Generative AI</text>
 <text x="62" y="280" font-size="18" fill="#A6BBD1">From reliable data foundations to intelligent applications</text>
 <text x="62" y="322" font-size="15" font-weight="600" letter-spacing="1" fill="#78E5D1">SQL   /   PYTHON   /   CLOUD   /   ML   /   LLM</text>
 </g>
