@@ -3,11 +3,9 @@
 ![Chinmayee Nayak — Data & AI Engineer | Database Engineering · Applied AI · Generative AI](./profile-banner.svg)
 
 **Delivery Module Lead @ Mphasis** · Bengaluru, India  
-9+ years of software, database and data engineering experience
+Experience across enterprise software, database development and data engineering
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chinmayee-n-134388187/) &nbsp; [![Live AI Demo](https://img.shields.io/badge/Live_AI_Demo-Open-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://payment-exception-intelligence.streamlit.app/) &nbsp; [![GitHub](https://img.shields.io/badge/GitHub-Projects-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/chinmayeegithubid?tab=repositories)
-
-**Microsoft Certified: SQL AI Developer Associate (DP-800) · December 2026**
 
 </div>
 
