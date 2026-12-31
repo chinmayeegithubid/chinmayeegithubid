@@ -13,13 +13,14 @@ Experience across enterprise software, database development and data engineering
 
 ## About me
 
-I build data-intensive systems and AI-powered applications that connect reliable data with intelligent decision-making. My professional background spans banking, database development, data integration, reconciliation, analytics and cloud modernization. I apply that foundation to hands-on Python, machine learning and generative AI projects.
+I am a Data & AI Engineer with experience across software development, relational and distributed databases, data integration, analytics, cloud modernization and intelligent applications. I work with SQL, PL/SQL, T-SQL and Python to build reliable database solutions and data pipelines, and apply machine learning and generative AI to practical business problems.
 
-| Data & Database Engineering | Applied AI & Generative AI |
+| Database & Data Engineering | Applied AI & Generative AI |
 | --- | --- |
-| SQL/PLSQL, PostgreSQL, relational and distributed databases | Python, machine learning, LLM application development |
-| Data modelling, ETL/ELT, validation and reconciliation | Retrieval-augmented generation (RAG), tool calling, document intelligence |
-| Database modernization, performance tuning and AWS | FastAPI, Streamlit, evaluation and human-in-the-loop workflows |
+| **Databases:** Oracle, PostgreSQL / Aurora, SQL Server (MSSQL), CockroachDB (CRDB), Snowflake | **AI development:** Python, machine learning, LLM applications and Agentic AI |
+| **Database development:** SQL, PL/SQL, T-SQL, schema design, stored procedures, indexing, query optimization | **Machine learning:** Data preprocessing, feature engineering, classification, anomaly detection and evaluation |
+| **Data engineering:** ETL/ELT, data modelling, warehousing, transformations, data quality, reconciliation and analytics | **Generative AI:** RAG, LLM tool calling, multimodal document intelligence and prompt engineering |
+| **Cloud & modernization:** Database migration, AWS data services, automation and CI/CD | **Application engineering:** FastAPI, REST APIs, Streamlit and human-in-the-loop workflows |
 
 ## Featured projects
 
