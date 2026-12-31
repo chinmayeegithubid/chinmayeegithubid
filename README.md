@@ -1,6 +1,6 @@
 <div align="center">
 
-![Chinmayee Nayak — Data & AI Engineer | Database Engineering · Applied AI · Generative AI](./profile-banner.svg)
+![Chinmayee Nayak — Data & AI Engineer | Data Engineering · Database Engineering · AI/ML · Generative AI](https://raw.githubusercontent.com/chinmayeegithubid/chinmayeegithubid/ba81f2130d4a965da50163ab196830d43f7f3589/profile-banner.svg)
 
 **Delivery Module Lead @ Mphasis** · Bengaluru, India  
 Experience across enterprise software, database development and data engineering
