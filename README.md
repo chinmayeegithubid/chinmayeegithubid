@@ -42,11 +42,11 @@ A multimodal document intelligence application using Google Gemini to answer nat
 
 [View source and documentation](https://github.com/chinmayeegithubid/BankStatement-Extractor)
 
-### 03 · AI Carbon Footprint Calculator
+### 03 · Carbon Intelligence & Sustainability Assistant
 
-An interactive application for estimating carbon emissions and exploring personalized climate recommendations powered by Gemini.
+An interactive sustainability analytics application with documented emission factors, annual and monthly estimates, what-if simulations, evidence-based guidance, a reproducible MLP evaluation lab and optional protected Gemini explanations.
 
-[Open live application](https://carbon-app.streamlit.app)
+[Open live application](https://carbon-app.streamlit.app) · [Source code and methodology](https://github.com/chinmayeegithubid/carbon-footprint-calculator)
 
 ### More machine learning & AI projects
 
